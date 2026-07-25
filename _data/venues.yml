@@ -1,0 +1,10 @@
+# Venue badges shown next to each publication.
+# The key must match the `abbr` field of a bibtex entry in _bibliography/papers.bib.
+ICML-W:
+  name: ICML Workshop
+  url: https://icml.cc/
+  color: "#0b6e99"
+ACL-W:
+  name: ACL Workshop
+  url: https://aclanthology.org/
+  color: "#a3163a"
