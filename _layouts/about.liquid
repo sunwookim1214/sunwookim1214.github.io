@@ -40,8 +40,6 @@ layout: default
 
     <div class="clearfix">{{ content }}</div>
 
-    <hr>
-
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2>
@@ -57,8 +55,6 @@ layout: default
       </h2>
       {% include latest_posts.liquid %}
     {% endif %}
-
-    <hr>
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
