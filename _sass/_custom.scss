@@ -3,3 +3,13 @@
   padding: 0 !important;
   color: #e67e22;
 }
+
+// Highlights "oral presentation" in a publication's venue line (bib entries with oral={true})
+.publications .periodical .oral {
+  color: #946c00;
+  font-weight: bold;
+}
+
+html[data-theme="dark"] .publications .periodical .oral {
+  color: #ffd54f;
+}
